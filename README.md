@@ -178,6 +178,13 @@ xExtracta reconoce el emisor solo:
 |---|---|
 | 🟢 **Neuquén** (BPN) | Resumen mensual de cuenta corriente en pesos del Banco Provincia del Neuquén. La columna de débito/crédito se lee por posición y se **verifica contra el saldo que imprime el banco en cada fila**. |
 
+**Novedades de la versión 3.2.3:**
+
+| | |
+|---|---|
+| **Meses sin movimientos** | Un extracto en el que el banco informa que no hubo movimientos en el período se indica como tal en el resultado del proceso. |
+| **Correcciones y ajustes** | Mejoras menores. |
+
 **Novedades de la versión 3.2.2:**
 
 | | |
